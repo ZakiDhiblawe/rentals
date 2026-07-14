@@ -1,0 +1,21 @@
+{
+ "app": "rentals",
+ "bg_color": "blue",
+ "creation": "2026-07-06 10:14:44.858925",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_image": "https://www.shutterstock.com/image-vector/home-rent-icon-600w-613180256.jpg",
+ "icon_type": "App",
+ "idx": 0,
+ "label": "Rental",
+ "link_type": "External",
+ "logo_url": "https://www.shutterstock.com/image-vector/home-rent-icon-600w-613180256.jpg",
+ "modified": "2026-07-06 10:15:59.405118",
+ "modified_by": "Administrator",
+ "name": "Rental",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

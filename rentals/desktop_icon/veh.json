@@ -1,0 +1,23 @@
+{
+ "app": "rentals",
+ "bg_color": "gray",
+ "creation": "2026-07-06 10:18:23.646844",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Veh",
+ "link_to": "Vehicle",
+ "link_type": "Workspace Sidebar",
+ "logo_url": "https://www.shutterstock.com/image-vector/home-rent-icon-600w-613180256.jpg",
+ "modified": "2026-07-06 10:20:00.612633",
+ "modified_by": "Administrator",
+ "name": "Veh",
+ "owner": "Administrator",
+ "parent_icon": "Rental",
+ "restrict_removal": 0,
+ "roles": [],
+ "sidebar": "Vehicle",
+ "standard": 1
+}
